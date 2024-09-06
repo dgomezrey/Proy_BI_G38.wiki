@@ -1,1 +1,28 @@
-Welcome to the Proy_BI_G38 wiki!
+# Trabajo en equipo:
+
+<table>
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Tareas</th>
+      <th>Descripción</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Alejandro Gonzalez</td>
+      <td>Carga, limpieza de datos e implementación de algoritmos</td>
+      <td>Esta encargado de realizar la carga, parte de la limpieza de los datos y la implementación de al menos 1 algoritmo</td>
+    </tr>
+    <tr>
+      <td>Maria Alejandra Lizarazo</td>
+      <td>Limpieza de datos e implementación de algoritmos</td>
+      <td>Esta encargada de parte de la limpieza de los datos y la implementación de al menos 1 algoritmo</td>
+    </tr>
+    <tr>
+      <td>Daniel Gomez Rey</td>
+      <td>Implementación de algoritmos y analitica</td>
+      <td>Esta encargado de la implmentación de al menos un algoritmo y el analisis de todos los resultados</td>
+    </tr>
+  </tbody>
+</table>
