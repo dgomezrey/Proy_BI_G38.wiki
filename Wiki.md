@@ -23,8 +23,8 @@ Observación: Todos los integrantes del equipo de trabajo participaron activa y 
     </tr>
     <tr>
       <td>Daniel Gomez Rey</td>
-      <td>Implementación de algoritmos y analitica</td>
-      <td>Esta encargado de la implmentación de al menos un algoritmo y el analisis de todos los resultados</td>
+      <td>Implementación de algoritmos y analítica</td>
+      <td>Esta encargado de la implementación de al menos un algoritmo, el análisis de resultados y creación de documentos</td>
     </tr>
   </tbody>
 </table>
