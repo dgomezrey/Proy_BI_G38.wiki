@@ -43,3 +43,5 @@ Observación: Todos los integrantes del equipo de trabajo participaron activa y 
   </tbody>
 </table>
 
+Todos los integrantes le dedicamos la misma cantidad de tiempo al proyecto, aproximadamente entre 6-8 horas cada uno. Nos parece que nos dividimos de manera equitativa el trabajo, y por ende nos asignaríamos los 100 puntos también equitativamente entre los tres miembros del equipo. 
+
