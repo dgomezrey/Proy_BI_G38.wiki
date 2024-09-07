@@ -1,17 +1,16 @@
 # Video presentación: 
-
 https://youtu.be/1Lc1YviK4Bg
 
 
 # Documento:
-
 [Bi-Proyecto1E1.docx](https://github.com/user-attachments/files/16920126/Bi-Proyecto1E1.docx)
-
 [Bi-Proyecto1E1.pdf](https://github.com/user-attachments/files/16920131/Bi-Proyecto1E1.pdf)
 
 # Notebook ejecutado:
 [Proyecto1E1.ipynb](https://github.com/dgomezrey/Proy_BI_G38/blob/main/Proyecto1E1.ipynb)
 
+# Carpeta drive con archivos .csv
+[Dataset procesado](https://drive.google.com/drive/folders/1Hn4GWiEwRouhPB0yWdjFgpfhc5pe9ydN?usp=sharing)
 
 # Trabajo en equipo:
 Observación: Todos los integrantes del equipo de trabajo participaron activa y equitativamente (en mayor o menor medida dependiendo de las tareas asignadas), en la carga, limpieza, implementación de algoritmos y analítica, por lo que todo el grupo hizo parte de todos los roles sugeridos en la entrega (Líder de negocio, Líder de datos, Lider de analitica, etc)
