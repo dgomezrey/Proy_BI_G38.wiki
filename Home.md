@@ -1,18 +1,58 @@
-# Video presentación: 
+# Proyecto 1 Etapa 2
+
+### Video presentación:
+
+### Documento: 
+
+### Código: 
+Tanto el código del notebook con el Pipeline y modelo como el código de la API están en la sección "<>Code" de github, en el archivo readme están todas las instrucciones para poder ejecutarlo correctamente 
+
+### Trabajo en equipo
+Observación: Todos los integrantes del equipo de trabajo participaron activamente en todas las fases del desarrollo de esta etapa del proyecto (en mayor o menor medida dependiendo de las tareas asignadas en la tabla), por lo que decidimos que los puntos de la calificación serán repartidos equitativamente
+
+<table>
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Tareas</th>
+      <th>Descripción</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Alejandro Gonzalez</td>
+      <td>Ingeniero de software responsable del diseño de la aplicación y responsable de desarrollar la aplicación final</td>
+      <td>Fue el principal encargado de la realización del frontend del API, además contribuyó en el backend para realizar los respectivos ajustes para verificar el correcto funcionamiento </td>
+    </tr>
+    <tr>
+      <td>Maria Alejandra Lizarazo</td>
+      <td>Lider del proyecto e ingeniera de datos</td>
+      <td>Fue la encargada de establecer los pasos a seguir para la realización de esta etapa del proyecto, adicionalmente, realizó el Pipeline, construcción del modelo analítico y supervisión de la realización de la aplicación final</td>
+    </tr>
+    <tr>
+      <td>Daniel Gomez Rey</td>
+      <td>Ingeniero de software responsable del diseño de la aplicación y responsable de desarrollar la aplicación final</td>
+      <td>Fue el principal encargado de la realización del backend del API, además contribuyó en el frontend para mostrar algunos resultados</td>
+    </tr>
+  </tbody>
+</table>
+
+# Proyecto 1 Etapa 1
+### Video presentación: 
 https://youtu.be/1Lc1YviK4Bg
 
 
-# Documento:
+### Documento:
 [Bi-Proyecto1E1.docx](https://github.com/user-attachments/files/16920126/Bi-Proyecto1E1.docx) <br>
 [Bi-Proyecto1E1.pdf](https://github.com/user-attachments/files/16920131/Bi-Proyecto1E1.pdf)
 
-# Notebook ejecutado:
+### Notebook ejecutado:
 [Proyecto1E1.ipynb](https://github.com/dgomezrey/Proy_BI_G38/blob/main/Proyecto1E1.ipynb)
 
-# Carpeta drive con archivos .csv
+### Carpeta drive con archivos .csv
 [Dataset procesado](https://drive.google.com/drive/folders/1Hn4GWiEwRouhPB0yWdjFgpfhc5pe9ydN?usp=sharing)
 
-# Trabajo en equipo:
+### Trabajo en equipo:
 Observación: Todos los integrantes del equipo de trabajo participaron activa y equitativamente (en mayor o menor medida dependiendo de las tareas asignadas), en la carga, limpieza, implementación de algoritmos y analítica, por lo que todo el grupo hizo parte de todos los roles sugeridos en la entrega (Líder de negocio, Líder de datos, Lider de analitica, etc)
 
 
