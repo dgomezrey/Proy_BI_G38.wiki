@@ -8,7 +8,8 @@
 Tanto el código del notebook con el Pipeline y modelo como el código de la API están en la sección "<>Code" de github, en el archivo readme están todas las instrucciones para poder ejecutarlo correctamente 
 
 ### Trabajo en equipo
-Observación: Todos los integrantes del equipo de trabajo participaron activamente en todas las fases del desarrollo de esta etapa del proyecto (en mayor o menor medida dependiendo de las tareas asignadas en la tabla), por lo que decidimos que los puntos de la calificación serán repartidos equitativamente
+Observación: Todos los integrantes del equipo de trabajo participaron activamente en todas las fases del desarrollo de esta etapa del proyecto (en mayor o menor medida dependiendo de las tareas asignadas en la tabla), por lo que decidimos que los puntos de la calificación serán repartidos equitativamente. 
+Todos los integrantes dedicaron la misma cantidad de tiempo al proyecto, aproximadamente entre 8 y 10 horas cada uno para desarrollar las tareas que fueron asignadas
 
 <table>
   <thead>
