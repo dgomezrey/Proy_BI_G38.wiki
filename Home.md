@@ -1,6 +1,7 @@
 # Proyecto 1 Etapa 2
 
 ### Video presentación:
+El video se encuentra en el padlet 
 
 ### Documento: 
 
