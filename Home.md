@@ -7,6 +7,9 @@ El video se encuentra en el padlet
 [Proyecto1-Etapa2.docx](https://github.com/user-attachments/files/17352369/Proyecto1-Etapa2.docx)
 
 
+[Proyecto1-Etapa2.pdf](https://github.com/user-attachments/files/17352560/Proyecto1-Etapa2.pdf)
+
+
 ### Código: 
 Tanto el código del notebook con el Pipeline y modelo como el código de la API están en la sección "<>Code" de github, en el archivo readme están todas las instrucciones para poder ejecutarlo correctamente 
 
